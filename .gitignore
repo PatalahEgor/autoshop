@@ -137,7 +137,7 @@ db.sqlite3-journal
 # Media files
 media/
 
-# Static files
+# Static files (исключаем, так как они должны быть собраны через collectstatic)
 static/
 
 # IDE
